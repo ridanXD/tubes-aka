@@ -1,0 +1,19 @@
+n,condition,repetitions,average_ms
+100,Best Case,10,0.01024
+100,Acak,10,0.19181
+100,Worst Case,10,0.36468
+200,Best Case,10,0.02233
+200,Acak,10,0.73906
+200,Worst Case,10,1.5587
+400,Best Case,10,0.04127
+400,Acak,10,3.34066
+400,Worst Case,10,5.8084
+600,Best Case,10,0.06102
+600,Acak,10,7.52532
+600,Worst Case,10,14.89216
+800,Best Case,10,0.08349
+800,Acak,10,12.53194
+800,Worst Case,10,24.43706
+1000,Best Case,10,0.09713
+1000,Acak,10,20.57777
+1000,Worst Case,10,38.90438
