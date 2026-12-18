@@ -50,3 +50,25 @@ STDERR: (empty)
 EXIT: 0
 SCREENSHOT: /home/ridanxd/tubesaka/tubes-aka/docs/screenshot_gui_merge_sort.png
 SHA256: 934b475182f744fee23ec963960bbb4b58972f33716425d705112bdab678cfbb
+
+SYSTEM TK INSTALL AND RETEST 2026-12-19
+COMMAND: sudo pacman -S --noconfirm tk
+STDOUT: installed tcl 8.6.16-1 and tk 8.6.16-1
+EXIT: 0
+COMMAND: pacman -Q tk tcl
+STDOUT: tk 8.6.16-1
+tcl 8.6.16-1
+STDERR: (empty)
+EXIT: 0
+COMMAND: python3 -c "import tkinter; print('Tk', tkinter.TkVersion)"
+STDOUT: Tk 8.6
+STDERR: (empty)
+EXIT: 0
+COMMAND: xvfb-run -a python3 - (AutoSortApp Merge Sort n=100 Acak Ascending; open chart)
+STDOUT: PASS GUI Merge Sort + chart tanpa pustaka sementara
+STDERR: (empty)
+EXIT: 0
+COMMAND: python3 -m unittest discover -q
+STDOUT: (empty)
+STDERR: Ran 4 tests in 0.429s; OK
+EXIT: 0
