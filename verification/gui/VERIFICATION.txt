@@ -1,0 +1,29 @@
+TARGET: /home/ridanxd/tubesaka/tubes-aka/gui.py
+CHANGED_SYMBOLS: AutoSortApp.run_merge_sort, AutoSortApp.run_sort, AutoSortApp.show_comparison_chart, AutoSortApp.prepare_data
+BASELINE_SHA256: b4b6d993f7d738840d5cdca582f50eb2ef2904df2120e618205b6c94d9c7bcdd
+MODIFIED_SHA256: b0b9357abddcff4e55415061e5b704976b46edf5e1d2039c636d5368d50c93a3
+ROLLBACK_SHA256: b4b6d993f7d738840d5cdca582f50eb2ef2904df2120e618205b6c94d9c7bcdd
+STATE: merge/chart methods absent -> present -> absent on rolled-back copy
+
+BASELINE COMMAND: ['/usr/bin/python3', '-c', 'import sys,types,importlib.util\ntk=types.ModuleType("tkinter"); tk.ttk=types.ModuleType("tkinter.ttk"); tk.messagebox=types.ModuleType("tkinter.messagebox")\nsys.modules["tkinter"]=tk; sys.modules["tkinter.ttk"]=tk.ttk; sys.modules["tkinter.messagebox"]=tk.messagebox\ns=importlib.util.spec_from_file_location("probe_gui",sys.argv[1]); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)\nprint("MERGE_BUTTON_METHOD="+str(hasattr(m.AutoSortApp,"run_merge_sort")))\nprint("CHART_METHOD="+str(hasattr(m.AutoSortApp,"show_comparison_chart")))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/gui/BASELINE.py']
+BASELINE STDOUT: 'MERGE_BUTTON_METHOD=False\nCHART_METHOD=False\n'
+BASELINE STDERR: ''
+BASELINE EXIT: 0
+
+MODIFIED COMMAND: ['/usr/bin/python3', '-c', 'import sys,types,importlib.util\ntk=types.ModuleType("tkinter"); tk.ttk=types.ModuleType("tkinter.ttk"); tk.messagebox=types.ModuleType("tkinter.messagebox")\nsys.modules["tkinter"]=tk; sys.modules["tkinter.ttk"]=tk.ttk; sys.modules["tkinter.messagebox"]=tk.messagebox\ns=importlib.util.spec_from_file_location("probe_gui",sys.argv[1]); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)\nprint("MERGE_BUTTON_METHOD="+str(hasattr(m.AutoSortApp,"run_merge_sort")))\nprint("CHART_METHOD="+str(hasattr(m.AutoSortApp,"show_comparison_chart")))\n', '/home/ridanxd/tubesaka/tubes-aka/gui.py']
+MODIFIED STDOUT: 'MERGE_BUTTON_METHOD=True\nCHART_METHOD=True\n'
+MODIFIED STDERR: ''
+MODIFIED EXIT: 0
+
+ROLLBACK_COMMAND COMMAND: ['/home/ridanxd/tubesaka/tubes-aka/verification/gui/ROLLBACK.sh', '/home/ridanxd/tubesaka/tubes-aka/verification/gui/ROLLBACK_COPY.py']
+ROLLBACK_COMMAND STDOUT: ''
+ROLLBACK_COMMAND STDERR: ''
+ROLLBACK_COMMAND EXIT: 0
+
+ROLLBACK COMMAND: ['/usr/bin/python3', '-c', 'import sys,types,importlib.util\ntk=types.ModuleType("tkinter"); tk.ttk=types.ModuleType("tkinter.ttk"); tk.messagebox=types.ModuleType("tkinter.messagebox")\nsys.modules["tkinter"]=tk; sys.modules["tkinter.ttk"]=tk.ttk; sys.modules["tkinter.messagebox"]=tk.messagebox\ns=importlib.util.spec_from_file_location("probe_gui",sys.argv[1]); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)\nprint("MERGE_BUTTON_METHOD="+str(hasattr(m.AutoSortApp,"run_merge_sort")))\nprint("CHART_METHOD="+str(hasattr(m.AutoSortApp,"show_comparison_chart")))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/gui/ROLLBACK_COPY.py']
+ROLLBACK STDOUT: 'MERGE_BUTTON_METHOD=False\nCHART_METHOD=False\n'
+ROLLBACK STDERR: ''
+ROLLBACK EXIT: 0
+
+GUI HEADLESS INTEGRATION: 16/16 combinations passed; rendering not tested (libtk8.6.so missing).
+BENCHMARK: 480/480 validated; raw/summary/chart created on same device.
