@@ -10,7 +10,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-`tkinter` juga perlu tersedia dari instalasi Python/sistem. Di Linux tertentu, paket OS `python3-tk` dan pustaka Tk diperlukan. Dataset sudah ada di `dataset/cars.csv`; `.venv` dan `__pycache__` diabaikan Git.
+`tkinter` juga perlu tersedia dari instalasi Python/sistem. Pada Arch Linux, jalankan `sudo pacman -S tk` bila muncul error `libtk8.6.so` (paket `tcl` terpasang sebagai dependensi). Pada distro lain, instal paket Tk yang sesuai. Dataset sudah ada di `dataset/cars.csv`; `.venv` dan `__pycache__` diabaikan Git.
 
 ## Menjalankan
 
@@ -31,7 +31,7 @@ Ukuran: 100, 200, 400, 600, 800, 1000; kondisi: Best Case, Acak, Worst Case, Ham
 ## Dokumen
 
 - `docs/ADR-001-strategy-pattern.md`: Mini ADR.
-- `docs/laporan_anggota_2.md`: draft bagian C rekursif, D, dan E berdasarkan pengukuran aktual.
+- `docs/laporan_anggota_2.md` dan `.docx`: draft bagian C rekursif, D, dan E berdasarkan pengukuran aktual; grafik tertanam di Word.
 - `verification/`: catatan pengujian dan rollback perubahan awal.
 
 Hasil awal anggota 1 di `benchmark_insertion.csv` dipertahankan sebagai dokumentasi, **bukan** pembanding final. Format laporan akhir, screenshot GUI, dan penggabungan dengan Word anggota 1 perlu dicek terhadap ketentuan resmi dosen.

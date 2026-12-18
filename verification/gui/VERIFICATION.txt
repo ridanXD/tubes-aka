@@ -27,3 +27,16 @@ ROLLBACK EXIT: 0
 
 GUI HEADLESS INTEGRATION: 16/16 combinations passed; rendering not tested (libtk8.6.so missing).
 BENCHMARK: 480/480 validated; raw/summary/chart created on same device.
+FOLLOW-UP GUI TEST 2026-12-19
+INITIAL COMMAND: xvfb-run -a python3 - (16 GUI combinations and chart)
+INITIAL STDERR: ImportError: libtk8.6.so: cannot open shared object file: No such file or directory
+INITIAL EXIT: 1
+CORRECTION: extracted official Arch tcl/tk packages to /tmp/tubesaka-tk; used LD_LIBRARY_PATH, TCL_LIBRARY, TK_LIBRARY with xvfb-run; no system install or repository-vendored library.
+COMMAND: LD_LIBRARY_PATH=/tmp/tubesaka-tk/usr/lib TCL_LIBRARY=/tmp/tubesaka-tk/usr/lib/tcl8.6 TK_LIBRARY=/tmp/tubesaka-tk/usr/lib/tk8.6 xvfb-run -a python3 - (16 real Tk sort combinations and chart window)
+INPUTS: n=100; Acak/Best Case/Worst Case/Hampir Terurut; Ascending/Descending; Insertion Sort/Merge Sort
+STDOUT:
+PASS REAL GUI 16/16 sort combinations
+PASS REAL GUI chart window opens
+gui_test_exit=0
+STDERR: (empty)
+EXIT: 0

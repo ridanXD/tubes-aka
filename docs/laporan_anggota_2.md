@@ -12,6 +12,8 @@ Slicing dan list `merged` memberi auxiliary space puncak Θ(n), ditambah stack r
 
 Grafik: `grafik_perbandingan.png`. Sumber data: `benchmark_comparison.csv` (480 pengukuran tervalidasi), ringkasan: `benchmark_comparison_summary.csv`. Semua angka di bawah adalah rata-rata 10 trial pada perangkat yang sama; unit milidetik. Kondisi hampir terurut menggunakan `max(1, n//20)` pertukaran tetangga dengan seed `42 + trial`. Benchmark ascending; pengujian descending ada di unit test. Spesifikasi perangkat/Python dan waktu eksekusi disimpan di `benchmark_comparison_metadata.txt`. Angka laptop anggota 1 tidak dicampurkan.
 
+![Grafik perbandingan running time Insertion Sort dan Merge Sort](grafik_perbandingan.png)
+
 ### Best Case
 
 | n | Insertion Sort (ms) | Merge Sort (ms) | Rasio Insertion/Merge |
@@ -60,7 +62,7 @@ Pada Best Case dan Hampir Terurut, Insertion Sort lebih cepat pada rentang ukura
 
 ## E. Kesimpulan
 
-Kedua algoritma benar untuk ascending, descending, dan harga duplikat; Merge Sort stabil dan sesuai kontrak benchmark/GUI. Pada dataset dan perangkat yang diuji, Merge Sort unggul untuk data acak dan terbalik pada n besar, sementara Insertion Sort unggul untuk data terurut/hampir terurut. Pemilihan algoritma dipisah dari GUI dengan Strategy Pattern. Keterbatasan: benchmark final hanya ascending, 10 trial per kombinasi, dan satu lingkungan eksekusi; tampilan GUI perlu diverifikasi manual pada sistem dengan Tk.
+Kedua algoritma benar untuk ascending, descending, dan harga duplikat; Merge Sort stabil dan sesuai kontrak benchmark/GUI. Pada dataset dan perangkat yang diuji, Merge Sort unggul untuk data acak dan terbalik pada n besar, sementara Insertion Sort unggul untuk data terurut/hampir terurut. Pemilihan algoritma dipisah dari GUI dengan Strategy Pattern. Keterbatasan: benchmark final hanya ascending, 10 trial per kombinasi, dan satu lingkungan eksekusi. Uji GUI otomatis pada display virtual lulus 16/16 kombinasi dan jendela grafik terbuka; penilaian tampilan serta screenshot tetap perlu dilakukan manual pada sistem dengan Tk.
 
 **Pekerjaan penggabungan laporan:** masukkan bagian ini ke dokumen Word anggota 1 dan tambahkan screenshot GUI sesuai format resmi dosen. Dokumen Word anggota 1 dan ketentuan resmi belum tersedia di workspace, sehingga penggabungan final belum dapat diverifikasi.
 
