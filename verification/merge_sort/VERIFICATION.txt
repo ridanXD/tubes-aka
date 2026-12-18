@@ -1,0 +1,60 @@
+TARGET: /home/ridanxd/tubesaka/tubes-aka/algorithms
+CHANGED_SYMBOL: merge_sort(data, ascending=True)
+BASELINE_FILE: /home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/BASELINE.py
+MODIFIED_FILE: /home/ridanxd/tubesaka/tubes-aka/algorithms/merge_sort.py
+DIFF_FILE: /home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/DIFF_FILE.patch
+VERIFICATION_FILE: /home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/VERIFICATION.txt
+ROLLBACK_FILE: /home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/ROLLBACK.sh
+BASELINE_SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+MODIFIED_SHA256: e194b81faa0cd23db245648f99624639a2f41e71d2b26aacaec344e59f0a725c
+ROLLBACK_SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+BASELINE_BYTES: 0 (new file)
+MODIFIED_BYTES: 963
+STATE: missing function -> present stable recursive sort -> missing function on separate rollback copy
+
+BASELINE COMMAND: ['/usr/bin/python3', '-c', 'import importlib.util,sys\np=sys.argv[1]; spec=importlib.util.spec_from_file_location("probe_merge",p); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)\nf=getattr(m,"merge_sort",None)\nif f is None:\n print("MISSING merge_sort")\nelse:\n for asc in (True,False):\n  data=[{"selling_price":2,"id":"A"},{"selling_price":1,"id":"B"},{"selling_price":2,"id":"C"},{"selling_price":1,"id":"D"}]\n  result=f(data,asc)\n  print(("ASC" if asc else "DESC")+" "+\',\'.join(x["id"] for x in result)+" same_list="+str(result is data))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/BASELINE.py']
+BASELINE STDOUT: 'MISSING merge_sort\n'
+BASELINE STDERR: ''
+BASELINE EXIT: 0
+
+MODIFIED COMMAND: ['/usr/bin/python3', '-c', 'import importlib.util,sys\np=sys.argv[1]; spec=importlib.util.spec_from_file_location("probe_merge",p); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)\nf=getattr(m,"merge_sort",None)\nif f is None:\n print("MISSING merge_sort")\nelse:\n for asc in (True,False):\n  data=[{"selling_price":2,"id":"A"},{"selling_price":1,"id":"B"},{"selling_price":2,"id":"C"},{"selling_price":1,"id":"D"}]\n  result=f(data,asc)\n  print(("ASC" if asc else "DESC")+" "+\',\'.join(x["id"] for x in result)+" same_list="+str(result is data))\n', '/home/ridanxd/tubesaka/tubes-aka/algorithms/merge_sort.py']
+MODIFIED STDOUT: 'ASC B,D,A,C same_list=True\nDESC A,C,B,D same_list=True\n'
+MODIFIED STDERR: ''
+MODIFIED EXIT: 0
+
+ROLLBACK_COMMAND COMMAND: ['/home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/ROLLBACK.sh', '/home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/ROLLBACK_COPY.py']
+ROLLBACK_COMMAND STDOUT: ''
+ROLLBACK_COMMAND STDERR: ''
+ROLLBACK_COMMAND EXIT: 0
+
+ROLLBACK COMMAND: ['/usr/bin/python3', '-c', 'import importlib.util,sys\np=sys.argv[1]; spec=importlib.util.spec_from_file_location("probe_merge",p); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)\nf=getattr(m,"merge_sort",None)\nif f is None:\n print("MISSING merge_sort")\nelse:\n for asc in (True,False):\n  data=[{"selling_price":2,"id":"A"},{"selling_price":1,"id":"B"},{"selling_price":2,"id":"C"},{"selling_price":1,"id":"D"}]\n  result=f(data,asc)\n  print(("ASC" if asc else "DESC")+" "+\',\'.join(x["id"] for x in result)+" same_list="+str(result is data))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/merge_sort/ROLLBACK_COPY.py']
+ROLLBACK STDOUT: 'MISSING merge_sort\n'
+ROLLBACK STDERR: ''
+ROLLBACK EXIT: 0
+
+DATASET_CHECK COMMAND: ['/usr/bin/python3', '-c', 'from algorithms.merge_sort import merge_sort\nfrom utils.dataset import load_dataset\nfrom utils.benchmark import measure_time\ncars=load_dataset()[:100]\nfor ascending in (True,False):\n data=cars.copy()\n expected=sorted(data,key=lambda car:car["selling_price"],reverse=not ascending)\n result,ms=measure_time(merge_sort,data,ascending)\n assert result==expected and data==cars and ms>=0\nprint("DATASET: 100 mobil, ascending dan descending sesuai referensi; input benchmark tetap; durasi nonnegatif")\n']
+DATASET_CHECK STDOUT: 'DATASET: 100 mobil, ascending dan descending sesuai referensi; input benchmark tetap; durasi nonnegatif\n'
+DATASET_CHECK STDERR: ''
+DATASET_CHECK EXIT: 0
+
+FOLLOW-UP TEST 2026-12-19
+COMMAND: python3 - (inline assertions: empty, single, duplicates, mixed, dataset_1000; both directions; compare sorted and insertion_sort; measure_time copy contract)
+INPUTS: [] ; one record ; duplicate prices [2,1,2,1] ; mixed [5,-1,5,0,3,-1] ; load_dataset()[:1000] ; load_dataset()[:100]
+STDOUT: PASS empty ascending n=0
+PASS empty descending n=0
+PASS single ascending n=1
+PASS single descending n=1
+PASS duplicates ascending n=4
+PASS duplicates descending n=4
+PASS mixed ascending n=6
+PASS mixed descending n=6
+PASS dataset_1000 ascending n=1000
+PASS dataset_1000 descending n=1000
+PASS measure_time copy-before-timer contract n=100 duration_ms=0.673192
+TOTAL PASS 11
+STDERR: (empty)
+EXIT: 0
+COMMAND: python3 -m py_compile algorithms/merge_sort.py
+STDOUT: (empty)
+STDERR: (empty)
+EXIT: 0

@@ -1,9 +1,10 @@
 
 import tkinter as tk
 from tkinter import ttk, messagebox
-import random
+from pathlib import Path
 
-from algorithms.insertion_sort import insertion_sort
+from algorithms.strategy import InsertionSortStrategy, MergeSortStrategy, SortingContext
+from utils.data_cases import CONDITIONS, prepare_data
 from utils.dataset import load_dataset
 from utils.benchmark import measure_time
 
@@ -16,6 +17,7 @@ class AutoSortApp:
         self.root.minsize(800, 500)
 
         self.cars = load_dataset()
+        self.sorting_context = SortingContext(InsertionSortStrategy())
 
         self.create_widgets()
         self.reset_data()
@@ -65,7 +67,7 @@ class AutoSortApp:
         ttk.Combobox(
             controls,
             textvariable=self.case_var,
-            values=["Acak", "Best Case", "Worst Case"],
+            values=CONDITIONS,
             state="readonly",
             width=15
         ).grid(row=0, column=3, padx=5)
@@ -96,7 +98,13 @@ class AutoSortApp:
         ttk.Button(
             buttons,
             text="Merge Sort",
-            state="disabled"
+            command=self.run_merge_sort
+        ).pack(side="left", padx=5)
+
+        ttk.Button(
+            buttons,
+            text="Grafik Perbandingan",
+            command=self.show_comparison_chart
         ).pack(side="left", padx=5)
 
         ttk.Button(
@@ -182,30 +190,10 @@ class AutoSortApp:
 
     def prepare_data(self):
         n = int(self.size_var.get())
-        data = self.cars[:n].copy()
-
-        ascending = (
-            self.order_var.get() == "Ascending"
+        return prepare_data(
+            self.cars, n, self.case_var.get(),
+            ascending=self.order_var.get() == "Ascending", seed=42
         )
-
-        condition = self.case_var.get()
-
-        if condition == "Best Case":
-            data.sort(
-                key=lambda car: car["selling_price"],
-                reverse=not ascending
-            )
-
-        elif condition == "Worst Case":
-            data.sort(
-                key=lambda car: car["selling_price"],
-                reverse=ascending
-            )
-
-        else:
-            random.Random(42).shuffle(data)
-
-        return data
 
     def show_data(self, data):
         for item in self.table.get_children():
@@ -237,6 +225,12 @@ class AutoSortApp:
         )
 
     def run_insertion_sort(self):
+        self.run_sort(InsertionSortStrategy(), "Insertion Sort")
+
+    def run_merge_sort(self):
+        self.run_sort(MergeSortStrategy(), "Merge Sort")
+
+    def run_sort(self, strategy, name):
         try:
             data = self.prepare_data()
 
@@ -244,16 +238,17 @@ class AutoSortApp:
                 self.order_var.get() == "Ascending"
             )
 
-            result, elapsed = measure_time(
-                insertion_sort,
-                data,
-                ascending
-            )
+            self.sorting_context.set_strategy(strategy)
+            result, elapsed = measure_time(self.sorting_context.sort, data, ascending)
+            expected = sorted(data, key=lambda car: car["selling_price"],
+                              reverse=not ascending)
+            if result != expected:
+                raise ValueError("Hasil pengurutan tidak sesuai referensi")
 
             self.show_data(result)
 
             self.result_var.set(
-                f"Insertion Sort: {elapsed:.4f} ms"
+                f"{name}: {elapsed:.4f} ms"
             )
 
             self.status_var.set(
@@ -267,3 +262,19 @@ class AutoSortApp:
             messagebox.showerror(
                 "Error", str(error)
             )
+
+    def show_comparison_chart(self):
+        chart = Path(__file__).resolve().parent / "grafik_perbandingan.png"
+        if not chart.is_file():
+            messagebox.showinfo("Grafik belum tersedia",
+                                "Jalankan python benchmark_comparison.py terlebih dahulu.")
+            return
+        from PIL import Image, ImageTk
+        window = tk.Toplevel(self.root)
+        window.title("Grafik Perbandingan")
+        image = Image.open(chart)
+        image.thumbnail((1100, 700))
+        photo = ImageTk.PhotoImage(image)
+        label = ttk.Label(window, image=photo)
+        label.image = photo
+        label.pack(padx=10, pady=10)

@@ -1,0 +1,49 @@
+condition,algorithm,n,repetitions,mean_ms
+Best Case,Insertion Sort,100,10,0.090864
+Best Case,Insertion Sort,200,10,0.178199
+Best Case,Insertion Sort,400,10,0.427120
+Best Case,Insertion Sort,600,10,0.525515
+Best Case,Insertion Sort,800,10,0.628529
+Best Case,Insertion Sort,1000,10,0.661344
+Best Case,Merge Sort,100,10,0.831925
+Best Case,Merge Sort,200,10,1.824525
+Best Case,Merge Sort,400,10,4.187688
+Best Case,Merge Sort,600,10,5.132939
+Best Case,Merge Sort,800,10,6.202176
+Best Case,Merge Sort,1000,10,6.766530
+Acak,Insertion Sort,100,10,1.968749
+Acak,Insertion Sort,200,10,5.244902
+Acak,Insertion Sort,400,10,30.798959
+Acak,Insertion Sort,600,10,60.031996
+Acak,Insertion Sort,800,10,104.705551
+Acak,Insertion Sort,1000,10,209.909596
+Acak,Merge Sort,100,10,1.183611
+Acak,Merge Sort,200,10,1.775809
+Acak,Merge Sort,400,10,5.025035
+Acak,Merge Sort,600,10,6.953817
+Acak,Merge Sort,800,10,8.525637
+Acak,Merge Sort,1000,10,12.578219
+Worst Case,Insertion Sort,100,10,4.430800
+Worst Case,Insertion Sort,200,10,13.830600
+Worst Case,Insertion Sort,400,10,62.035569
+Worst Case,Insertion Sort,600,10,123.842130
+Worst Case,Insertion Sort,800,10,190.714913
+Worst Case,Insertion Sort,1000,10,236.116843
+Worst Case,Merge Sort,100,10,0.965977
+Worst Case,Merge Sort,200,10,1.769016
+Worst Case,Merge Sort,400,10,3.621782
+Worst Case,Merge Sort,600,10,5.979848
+Worst Case,Merge Sort,800,10,5.823272
+Worst Case,Merge Sort,1000,10,6.716683
+Hampir Terurut,Insertion Sort,100,10,0.096273
+Hampir Terurut,Insertion Sort,200,10,0.183844
+Hampir Terurut,Insertion Sort,400,10,0.302360
+Hampir Terurut,Insertion Sort,600,10,0.517145
+Hampir Terurut,Insertion Sort,800,10,0.583257
+Hampir Terurut,Insertion Sort,1000,10,0.544790
+Hampir Terurut,Merge Sort,100,10,0.864173
+Hampir Terurut,Merge Sort,200,10,1.908047
+Hampir Terurut,Merge Sort,400,10,3.341306
+Hampir Terurut,Merge Sort,600,10,4.625792
+Hampir Terurut,Merge Sort,800,10,5.277227
+Hampir Terurut,Merge Sort,1000,10,4.764891
