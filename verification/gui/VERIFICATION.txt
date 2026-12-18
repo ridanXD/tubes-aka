@@ -40,3 +40,13 @@ PASS REAL GUI chart window opens
 gui_test_exit=0
 STDERR: (empty)
 EXIT: 0
+
+SCREENSHOT TEST 2026-12-19
+COMMAND: LD_LIBRARY_PATH=/tmp/tubesaka-tk/usr/lib TCL_LIBRARY=/tmp/tubesaka-tk/usr/lib/tcl8.6 TK_LIBRARY=/tmp/tubesaka-tk/usr/lib/tk8.6 xvfb-run -a -s "-screen 0 1280x900x24" python3 - (AutoSortApp; Acak/Ascending/n=100; run_merge_sort; ImageGrab.grab)
+STDOUT: status Jumlah data: 100 | Kondisi: Acak | Urutan: Ascending | Pengurutan selesai
+result Merge Sort: 0.6826 ms
+size (1000, 650)
+STDERR: (empty)
+EXIT: 0
+SCREENSHOT: /home/ridanxd/tubesaka/tubes-aka/docs/screenshot_gui_merge_sort.png
+SHA256: 934b475182f744fee23ec963960bbb4b58972f33716425d705112bdab678cfbb

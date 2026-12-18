@@ -12,7 +12,7 @@ Slicing dan list `merged` memberi auxiliary space puncak Θ(n), ditambah stack r
 
 Grafik: `grafik_perbandingan.png`. Sumber data: `benchmark_comparison.csv` (480 pengukuran tervalidasi), ringkasan: `benchmark_comparison_summary.csv`. Semua angka di bawah adalah rata-rata 10 trial pada perangkat yang sama; unit milidetik. Kondisi hampir terurut menggunakan `max(1, n//20)` pertukaran tetangga dengan seed `42 + trial`. Benchmark ascending; pengujian descending ada di unit test. Spesifikasi perangkat/Python dan waktu eksekusi disimpan di `benchmark_comparison_metadata.txt`. Angka laptop anggota 1 tidak dicampurkan.
 
-![Grafik perbandingan running time Insertion Sort dan Merge Sort](grafik_perbandingan.png)
+![Grafik perbandingan running time Insertion Sort dan Merge Sort](../grafik_perbandingan.png)
 
 ### Best Case
 
@@ -59,6 +59,12 @@ Grafik: `grafik_perbandingan.png`. Sumber data: `benchmark_comparison.csv` (480 
 | 1000 | 0.5448 | 4.7649 | 0.11× |
 
 Pada Best Case dan Hampir Terurut, Insertion Sort lebih cepat pada rentang ukuran yang diuji karena pergeseran sedikit dan overhead rekursi/alokasi Merge Sort. Pada Acak dan Worst Case, Merge Sort lebih cepat pada ukuran besar, konsisten dengan pertumbuhan Θ(n log n) dibanding Θ(n²). Titik silang dan rasio bukan konstanta universal; dipengaruhi implementasi Python, perangkat, dan variasi pengukuran. Harga duplikat serta definisi kondisi memengaruhi jumlah perbandingan aktual. Grafik mendukung teori, tetapi bukan pembuktian matematis.
+
+### Screenshot integrasi GUI
+
+Gambar berikut diambil dari GUI nyata pada display virtual: Merge Sort, 100 mobil acak, ascending. Waktu yang tampil adalah satu eksekusi GUI, **bukan** rata-rata benchmark pada tabel.
+
+![GUI setelah pengurutan Merge Sort](screenshot_gui_merge_sort.png)
 
 ## E. Kesimpulan
 
