@@ -1,0 +1,42 @@
+TARGET: /home/ridanxd/tubesaka/tubes-aka/algorithms
+CHANGED_SYMBOLS: SortingStrategy.sort, InsertionSortStrategy.sort, MergeSortStrategy.sort, SortingContext.set_strategy, SortingContext.sort
+BASELINE_SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+MODIFIED_SHA256: d6d7c6882c5e5dd1eec20e45b3fdb39bf4e43ad42f94b4bc1f297863d2d7e424
+ROLLBACK_SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+STATE: missing Strategy Pattern -> strategy switching works -> missing on rolled-back separate copy
+
+BASELINE COMMAND: ['/usr/bin/python3', '-c', 'import importlib.util,sys\nspec=importlib.util.spec_from_file_location("probe_strategy",sys.argv[1]); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)\nif not hasattr(m,"SortingContext"):\n print("MISSING SortingContext")\nelse:\n data=[{"selling_price":2,"id":"A"},{"selling_price":1,"id":"B"},{"selling_price":2,"id":"C"}]\n context=m.SortingContext(m.InsertionSortStrategy())\n print("INSERTION ASC "+\',\'.join(x["id"] for x in context.sort(data.copy())))\n context.set_strategy(m.MergeSortStrategy())\n print("MERGE DESC "+\',\'.join(x["id"] for x in context.sort(data.copy(),False)))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/strategy/BASELINE.py']
+BASELINE STDOUT: 'MISSING SortingContext\n'
+BASELINE STDERR: ''
+BASELINE EXIT: 0
+
+MODIFIED COMMAND: ['/usr/bin/python3', '-c', 'import importlib.util,sys\nspec=importlib.util.spec_from_file_location("probe_strategy",sys.argv[1]); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)\nif not hasattr(m,"SortingContext"):\n print("MISSING SortingContext")\nelse:\n data=[{"selling_price":2,"id":"A"},{"selling_price":1,"id":"B"},{"selling_price":2,"id":"C"}]\n context=m.SortingContext(m.InsertionSortStrategy())\n print("INSERTION ASC "+\',\'.join(x["id"] for x in context.sort(data.copy())))\n context.set_strategy(m.MergeSortStrategy())\n print("MERGE DESC "+\',\'.join(x["id"] for x in context.sort(data.copy(),False)))\n', '/home/ridanxd/tubesaka/tubes-aka/algorithms/strategy.py']
+MODIFIED STDOUT: 'INSERTION ASC B,A,C\nMERGE DESC A,C,B\n'
+MODIFIED STDERR: ''
+MODIFIED EXIT: 0
+
+ROLLBACK_COMMAND COMMAND: ['/home/ridanxd/tubesaka/tubes-aka/verification/strategy/ROLLBACK.sh', '/home/ridanxd/tubesaka/tubes-aka/verification/strategy/ROLLBACK_COPY.py']
+ROLLBACK_COMMAND STDOUT: ''
+ROLLBACK_COMMAND STDERR: ''
+ROLLBACK_COMMAND EXIT: 0
+
+ROLLBACK COMMAND: ['/usr/bin/python3', '-c', 'import importlib.util,sys\nspec=importlib.util.spec_from_file_location("probe_strategy",sys.argv[1]); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)\nif not hasattr(m,"SortingContext"):\n print("MISSING SortingContext")\nelse:\n data=[{"selling_price":2,"id":"A"},{"selling_price":1,"id":"B"},{"selling_price":2,"id":"C"}]\n context=m.SortingContext(m.InsertionSortStrategy())\n print("INSERTION ASC "+\',\'.join(x["id"] for x in context.sort(data.copy())))\n context.set_strategy(m.MergeSortStrategy())\n print("MERGE DESC "+\',\'.join(x["id"] for x in context.sort(data.copy(),False)))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/strategy/ROLLBACK_COPY.py']
+ROLLBACK STDOUT: 'MISSING SortingContext\n'
+ROLLBACK STDERR: ''
+ROLLBACK EXIT: 0
+
+FOLLOW-UP TEST 2026-12-19
+COMMAND: python3 - (inline assertions for abstract interface, context switching, both directions, dataset[:100], measure_time)
+INPUTS: load_dataset()[:100], ascending=True/False, both strategies
+STDOUT: PASS abstract interface
+PASS insertion ascending n=100
+PASS insertion descending n=100
+PASS merge ascending n=100
+PASS merge descending n=100
+TOTAL PASS 5
+STDERR: (empty)
+EXIT: 0
+COMMAND: python3 -m py_compile algorithms/merge_sort.py algorithms/strategy.py
+STDOUT: (empty)
+STDERR: (empty)
+EXIT: 0

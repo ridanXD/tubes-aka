@@ -1,0 +1,10 @@
+UTC: 2026-12-18T18:21:24.783541+00:00
+Perangkat: Linux-7.1.8-arch1-3-x86_64-with-glibc2.44
+Python: 3.14.7
+Arah: ascending
+Ukuran: 100, 200, 400, 600, 800, 1000
+Pengulangan: 10 per ukuran dan kondisi
+Seed: 42 + trial (0..9)
+Hampir Terurut: max(1, n//20) pertukaran elemen berdekatan
+Input identik untuk kedua algoritma pada tiap trial.
+Salinan input oleh measure_time sebelum timer; validasi dan grafik di luar timer.

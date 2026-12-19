@@ -1,0 +1,481 @@
+n,condition,trial,seed,algorithm,elapsed_ms,valid
+100,Best Case,0,42,Insertion Sort,0.102003,True
+100,Best Case,0,42,Merge Sort,0.896219,True
+100,Best Case,1,43,Insertion Sort,0.101025,True
+100,Best Case,1,43,Merge Sort,0.925210,True
+100,Best Case,2,44,Insertion Sort,0.096045,True
+100,Best Case,2,44,Merge Sort,0.809426,True
+100,Best Case,3,45,Insertion Sort,0.082683,True
+100,Best Case,3,45,Merge Sort,0.798246,True
+100,Best Case,4,46,Insertion Sort,0.083643,True
+100,Best Case,4,46,Merge Sort,0.800922,True
+100,Best Case,5,47,Insertion Sort,0.070840,True
+100,Best Case,5,47,Merge Sort,0.814288,True
+100,Best Case,6,48,Insertion Sort,0.088086,True
+100,Best Case,6,48,Merge Sort,0.750445,True
+100,Best Case,7,49,Insertion Sort,0.081896,True
+100,Best Case,7,49,Merge Sort,0.870594,True
+100,Best Case,8,50,Insertion Sort,0.090221,True
+100,Best Case,8,50,Merge Sort,0.825796,True
+100,Best Case,9,51,Insertion Sort,0.112202,True
+100,Best Case,9,51,Merge Sort,0.828105,True
+100,Acak,0,42,Insertion Sort,2.297855,True
+100,Acak,0,42,Merge Sort,1.469854,True
+100,Acak,1,43,Insertion Sort,2.212228,True
+100,Acak,1,43,Merge Sort,1.183708,True
+100,Acak,2,44,Insertion Sort,2.007593,True
+100,Acak,2,44,Merge Sort,1.141568,True
+100,Acak,3,45,Insertion Sort,2.231289,True
+100,Acak,3,45,Merge Sort,1.183646,True
+100,Acak,4,46,Insertion Sort,1.727399,True
+100,Acak,4,46,Merge Sort,1.185958,True
+100,Acak,5,47,Insertion Sort,1.975291,True
+100,Acak,5,47,Merge Sort,1.160026,True
+100,Acak,6,48,Insertion Sort,1.820996,True
+100,Acak,6,48,Merge Sort,1.047700,True
+100,Acak,7,49,Insertion Sort,1.734782,True
+100,Acak,7,49,Merge Sort,1.075193,True
+100,Acak,8,50,Insertion Sort,1.887840,True
+100,Acak,8,50,Merge Sort,1.078458,True
+100,Acak,9,51,Insertion Sort,1.792214,True
+100,Acak,9,51,Merge Sort,1.309998,True
+100,Worst Case,0,42,Insertion Sort,6.896908,True
+100,Worst Case,0,42,Merge Sort,0.962850,True
+100,Worst Case,1,43,Insertion Sort,6.789256,True
+100,Worst Case,1,43,Merge Sort,1.013510,True
+100,Worst Case,2,44,Insertion Sort,3.659824,True
+100,Worst Case,2,44,Merge Sort,0.913437,True
+100,Worst Case,3,45,Insertion Sort,3.376848,True
+100,Worst Case,3,45,Merge Sort,0.920400,True
+100,Worst Case,4,46,Insertion Sort,3.877508,True
+100,Worst Case,4,46,Merge Sort,1.167925,True
+100,Worst Case,5,47,Insertion Sort,4.317652,True
+100,Worst Case,5,47,Merge Sort,0.938109,True
+100,Worst Case,6,48,Insertion Sort,3.859318,True
+100,Worst Case,6,48,Merge Sort,0.941206,True
+100,Worst Case,7,49,Insertion Sort,3.630061,True
+100,Worst Case,7,49,Merge Sort,0.902170,True
+100,Worst Case,8,50,Insertion Sort,4.071449,True
+100,Worst Case,8,50,Merge Sort,0.949826,True
+100,Worst Case,9,51,Insertion Sort,3.829177,True
+100,Worst Case,9,51,Merge Sort,0.950333,True
+100,Hampir Terurut,0,42,Insertion Sort,0.095463,True
+100,Hampir Terurut,0,42,Merge Sort,0.842124,True
+100,Hampir Terurut,1,43,Insertion Sort,0.110606,True
+100,Hampir Terurut,1,43,Merge Sort,0.826638,True
+100,Hampir Terurut,2,44,Insertion Sort,0.092889,True
+100,Hampir Terurut,2,44,Merge Sort,0.839950,True
+100,Hampir Terurut,3,45,Insertion Sort,0.089269,True
+100,Hampir Terurut,3,45,Merge Sort,0.829380,True
+100,Hampir Terurut,4,46,Insertion Sort,0.092513,True
+100,Hampir Terurut,4,46,Merge Sort,0.856755,True
+100,Hampir Terurut,5,47,Insertion Sort,0.102650,True
+100,Hampir Terurut,5,47,Merge Sort,1.035418,True
+100,Hampir Terurut,6,48,Insertion Sort,0.090982,True
+100,Hampir Terurut,6,48,Merge Sort,0.857125,True
+100,Hampir Terurut,7,49,Insertion Sort,0.089852,True
+100,Hampir Terurut,7,49,Merge Sort,0.864178,True
+100,Hampir Terurut,8,50,Insertion Sort,0.089132,True
+100,Hampir Terurut,8,50,Merge Sort,0.869248,True
+100,Hampir Terurut,9,51,Insertion Sort,0.109379,True
+100,Hampir Terurut,9,51,Merge Sort,0.820912,True
+200,Best Case,0,42,Insertion Sort,0.174259,True
+200,Best Case,0,42,Merge Sort,1.806885,True
+200,Best Case,1,43,Insertion Sort,0.177574,True
+200,Best Case,1,43,Merge Sort,1.803408,True
+200,Best Case,2,44,Insertion Sort,0.196723,True
+200,Best Case,2,44,Merge Sort,1.773820,True
+200,Best Case,3,45,Insertion Sort,0.177921,True
+200,Best Case,3,45,Merge Sort,1.821742,True
+200,Best Case,4,46,Insertion Sort,0.175491,True
+200,Best Case,4,46,Merge Sort,2.176114,True
+200,Best Case,5,47,Insertion Sort,0.178316,True
+200,Best Case,5,47,Merge Sort,1.817461,True
+200,Best Case,6,48,Insertion Sort,0.180025,True
+200,Best Case,6,48,Merge Sort,1.830051,True
+200,Best Case,7,49,Insertion Sort,0.177493,True
+200,Best Case,7,49,Merge Sort,1.791871,True
+200,Best Case,8,50,Insertion Sort,0.173399,True
+200,Best Case,8,50,Merge Sort,1.724668,True
+200,Best Case,9,51,Insertion Sort,0.170791,True
+200,Best Case,9,51,Merge Sort,1.699230,True
+200,Acak,0,42,Insertion Sort,8.229275,True
+200,Acak,0,42,Merge Sort,2.460124,True
+200,Acak,1,43,Insertion Sort,7.684852,True
+200,Acak,1,43,Merge Sort,2.556593,True
+200,Acak,2,44,Insertion Sort,5.854340,True
+200,Acak,2,44,Merge Sort,2.077982,True
+200,Acak,3,45,Insertion Sort,5.928292,True
+200,Acak,3,45,Merge Sort,1.976593,True
+200,Acak,4,46,Insertion Sort,4.296028,True
+200,Acak,4,46,Merge Sort,1.372248,True
+200,Acak,5,47,Insertion Sort,4.510996,True
+200,Acak,5,47,Merge Sort,1.441254,True
+200,Acak,6,48,Insertion Sort,4.484346,True
+200,Acak,6,48,Merge Sort,1.909144,True
+200,Acak,7,49,Insertion Sort,4.064546,True
+200,Acak,7,49,Merge Sort,1.292528,True
+200,Acak,8,50,Insertion Sort,3.293302,True
+200,Acak,8,50,Merge Sort,1.375861,True
+200,Acak,9,51,Insertion Sort,4.103042,True
+200,Acak,9,51,Merge Sort,1.295759,True
+200,Worst Case,0,42,Insertion Sort,8.031706,True
+200,Worst Case,0,42,Merge Sort,1.167428,True
+200,Worst Case,1,43,Insertion Sort,8.847221,True
+200,Worst Case,1,43,Merge Sort,1.099066,True
+200,Worst Case,2,44,Insertion Sort,9.888072,True
+200,Worst Case,2,44,Merge Sort,1.339397,True
+200,Worst Case,3,45,Insertion Sort,14.600341,True
+200,Worst Case,3,45,Merge Sort,2.027755,True
+200,Worst Case,4,46,Insertion Sort,15.736287,True
+200,Worst Case,4,46,Merge Sort,1.927389,True
+200,Worst Case,5,47,Insertion Sort,16.006934,True
+200,Worst Case,5,47,Merge Sort,2.019851,True
+200,Worst Case,6,48,Insertion Sort,16.215073,True
+200,Worst Case,6,48,Merge Sort,2.066705,True
+200,Worst Case,7,49,Insertion Sort,16.381350,True
+200,Worst Case,7,49,Merge Sort,2.020764,True
+200,Worst Case,8,50,Insertion Sort,16.615661,True
+200,Worst Case,8,50,Merge Sort,2.011266,True
+200,Worst Case,9,51,Insertion Sort,15.983354,True
+200,Worst Case,9,51,Merge Sort,2.010536,True
+200,Hampir Terurut,0,42,Insertion Sort,0.177463,True
+200,Hampir Terurut,0,42,Merge Sort,2.116174,True
+200,Hampir Terurut,1,43,Insertion Sort,0.194724,True
+200,Hampir Terurut,1,43,Merge Sort,2.034506,True
+200,Hampir Terurut,2,44,Insertion Sort,0.203886,True
+200,Hampir Terurut,2,44,Merge Sort,1.627793,True
+200,Hampir Terurut,3,45,Insertion Sort,0.172436,True
+200,Hampir Terurut,3,45,Merge Sort,1.880792,True
+200,Hampir Terurut,4,46,Insertion Sort,0.172065,True
+200,Hampir Terurut,4,46,Merge Sort,1.796548,True
+200,Hampir Terurut,5,47,Insertion Sort,0.171120,True
+200,Hampir Terurut,5,47,Merge Sort,1.876356,True
+200,Hampir Terurut,6,48,Insertion Sort,0.187060,True
+200,Hampir Terurut,6,48,Merge Sort,1.795408,True
+200,Hampir Terurut,7,49,Insertion Sort,0.165769,True
+200,Hampir Terurut,7,49,Merge Sort,1.835121,True
+200,Hampir Terurut,8,50,Insertion Sort,0.188403,True
+200,Hampir Terurut,8,50,Merge Sort,2.303479,True
+200,Hampir Terurut,9,51,Insertion Sort,0.205517,True
+200,Hampir Terurut,9,51,Merge Sort,1.814291,True
+400,Best Case,0,42,Insertion Sort,0.422637,True
+400,Best Case,0,42,Merge Sort,3.900915,True
+400,Best Case,1,43,Insertion Sort,0.427569,True
+400,Best Case,1,43,Merge Sort,3.985840,True
+400,Best Case,2,44,Insertion Sort,0.422663,True
+400,Best Case,2,44,Merge Sort,4.489946,True
+400,Best Case,3,45,Insertion Sort,0.401501,True
+400,Best Case,3,45,Merge Sort,4.039591,True
+400,Best Case,4,46,Insertion Sort,0.375033,True
+400,Best Case,4,46,Merge Sort,3.941016,True
+400,Best Case,5,47,Insertion Sort,0.579207,True
+400,Best Case,5,47,Merge Sort,4.357257,True
+400,Best Case,6,48,Insertion Sort,0.401785,True
+400,Best Case,6,48,Merge Sort,4.187685,True
+400,Best Case,7,49,Insertion Sort,0.404383,True
+400,Best Case,7,49,Merge Sort,4.102877,True
+400,Best Case,8,50,Insertion Sort,0.416683,True
+400,Best Case,8,50,Merge Sort,4.768832,True
+400,Best Case,9,51,Insertion Sort,0.419736,True
+400,Best Case,9,51,Merge Sort,4.102924,True
+400,Acak,0,42,Insertion Sort,28.993535,True
+400,Acak,0,42,Merge Sort,4.891583,True
+400,Acak,1,43,Insertion Sort,28.047295,True
+400,Acak,1,43,Merge Sort,3.523168,True
+400,Acak,2,44,Insertion Sort,29.698523,True
+400,Acak,2,44,Merge Sort,2.890058,True
+400,Acak,3,45,Insertion Sort,25.455422,True
+400,Acak,3,45,Merge Sort,5.271295,True
+400,Acak,4,46,Insertion Sort,32.334936,True
+400,Acak,4,46,Merge Sort,4.562189,True
+400,Acak,5,47,Insertion Sort,32.172717,True
+400,Acak,5,47,Merge Sort,5.844451,True
+400,Acak,6,48,Insertion Sort,33.524595,True
+400,Acak,6,48,Merge Sort,6.476047,True
+400,Acak,7,49,Insertion Sort,31.669255,True
+400,Acak,7,49,Merge Sort,5.340332,True
+400,Acak,8,50,Insertion Sort,33.302616,True
+400,Acak,8,50,Merge Sort,5.795519,True
+400,Acak,9,51,Insertion Sort,32.790691,True
+400,Acak,9,51,Merge Sort,5.655704,True
+400,Worst Case,0,42,Insertion Sort,64.411692,True
+400,Worst Case,0,42,Merge Sort,3.402494,True
+400,Worst Case,1,43,Insertion Sort,50.700150,True
+400,Worst Case,1,43,Merge Sort,2.699790,True
+400,Worst Case,2,44,Insertion Sort,61.551557,True
+400,Worst Case,2,44,Merge Sort,4.053666,True
+400,Worst Case,3,45,Insertion Sort,60.153763,True
+400,Worst Case,3,45,Merge Sort,3.563228,True
+400,Worst Case,4,46,Insertion Sort,60.938958,True
+400,Worst Case,4,46,Merge Sort,4.170586,True
+400,Worst Case,5,47,Insertion Sort,65.480132,True
+400,Worst Case,5,47,Merge Sort,3.830373,True
+400,Worst Case,6,48,Insertion Sort,65.856976,True
+400,Worst Case,6,48,Merge Sort,3.430826,True
+400,Worst Case,7,49,Insertion Sort,65.168808,True
+400,Worst Case,7,49,Merge Sort,4.367997,True
+400,Worst Case,8,50,Insertion Sort,62.793425,True
+400,Worst Case,8,50,Merge Sort,3.510484,True
+400,Worst Case,9,51,Insertion Sort,63.300232,True
+400,Worst Case,9,51,Merge Sort,3.188372,True
+400,Hampir Terurut,0,42,Insertion Sort,0.221787,True
+400,Hampir Terurut,0,42,Merge Sort,2.629323,True
+400,Hampir Terurut,1,43,Insertion Sort,0.220318,True
+400,Hampir Terurut,1,43,Merge Sort,4.004376,True
+400,Hampir Terurut,2,44,Insertion Sort,0.493232,True
+400,Hampir Terurut,2,44,Merge Sort,3.436648,True
+400,Hampir Terurut,3,45,Insertion Sort,0.239992,True
+400,Hampir Terurut,3,45,Merge Sort,2.353262,True
+400,Hampir Terurut,4,46,Insertion Sort,0.238513,True
+400,Hampir Terurut,4,46,Merge Sort,3.336794,True
+400,Hampir Terurut,5,47,Insertion Sort,0.455841,True
+400,Hampir Terurut,5,47,Merge Sort,4.307875,True
+400,Hampir Terurut,6,48,Insertion Sort,0.480333,True
+400,Hampir Terurut,6,48,Merge Sort,3.197101,True
+400,Hampir Terurut,7,49,Insertion Sort,0.220871,True
+400,Hampir Terurut,7,49,Merge Sort,3.230853,True
+400,Hampir Terurut,8,50,Insertion Sort,0.224924,True
+400,Hampir Terurut,8,50,Merge Sort,2.951123,True
+400,Hampir Terurut,9,51,Insertion Sort,0.227791,True
+400,Hampir Terurut,9,51,Merge Sort,3.965706,True
+600,Best Case,0,42,Insertion Sort,0.339627,True
+600,Best Case,0,42,Merge Sort,4.933673,True
+600,Best Case,1,43,Insertion Sort,0.633154,True
+600,Best Case,1,43,Merge Sort,5.942057,True
+600,Best Case,2,44,Insertion Sort,0.542944,True
+600,Best Case,2,44,Merge Sort,4.375338,True
+600,Best Case,3,45,Insertion Sort,0.642102,True
+600,Best Case,3,45,Merge Sort,4.877874,True
+600,Best Case,4,46,Insertion Sort,0.636061,True
+600,Best Case,4,46,Merge Sort,5.410131,True
+600,Best Case,5,47,Insertion Sort,0.356658,True
+600,Best Case,5,47,Merge Sort,4.202313,True
+600,Best Case,6,48,Insertion Sort,0.461291,True
+600,Best Case,6,48,Merge Sort,4.723303,True
+600,Best Case,7,49,Insertion Sort,0.416484,True
+600,Best Case,7,49,Merge Sort,6.576967,True
+600,Best Case,8,50,Insertion Sort,0.702072,True
+600,Best Case,8,50,Merge Sort,5.787201,True
+600,Best Case,9,51,Insertion Sort,0.524755,True
+600,Best Case,9,51,Merge Sort,4.500538,True
+600,Acak,0,42,Insertion Sort,58.636191,True
+600,Acak,0,42,Merge Sort,6.804223,True
+600,Acak,1,43,Insertion Sort,41.384233,True
+600,Acak,1,43,Merge Sort,4.825856,True
+600,Acak,2,44,Insertion Sort,42.325594,True
+600,Acak,2,44,Merge Sort,4.780486,True
+600,Acak,3,45,Insertion Sort,43.091528,True
+600,Acak,3,45,Merge Sort,6.354832,True
+600,Acak,4,46,Insertion Sort,45.499182,True
+600,Acak,4,46,Merge Sort,8.609865,True
+600,Acak,5,47,Insertion Sort,80.154307,True
+600,Acak,5,47,Merge Sort,8.943290,True
+600,Acak,6,48,Insertion Sort,70.359222,True
+600,Acak,6,48,Merge Sort,7.876746,True
+600,Acak,7,49,Insertion Sort,79.057901,True
+600,Acak,7,49,Merge Sort,4.913859,True
+600,Acak,8,50,Insertion Sort,80.244666,True
+600,Acak,8,50,Merge Sort,9.587934,True
+600,Acak,9,51,Insertion Sort,59.567139,True
+600,Acak,9,51,Merge Sort,6.841074,True
+600,Worst Case,0,42,Insertion Sort,108.957038,True
+600,Worst Case,0,42,Merge Sort,6.769680,True
+600,Worst Case,1,43,Insertion Sort,116.734014,True
+600,Worst Case,1,43,Merge Sort,6.702973,True
+600,Worst Case,2,44,Insertion Sort,143.618139,True
+600,Worst Case,2,44,Merge Sort,5.957252,True
+600,Worst Case,3,45,Insertion Sort,127.582138,True
+600,Worst Case,3,45,Merge Sort,5.023581,True
+600,Worst Case,4,46,Insertion Sort,137.256786,True
+600,Worst Case,4,46,Merge Sort,4.388927,True
+600,Worst Case,5,47,Insertion Sort,108.394493,True
+600,Worst Case,5,47,Merge Sort,6.290830,True
+600,Worst Case,6,48,Insertion Sort,126.465988,True
+600,Worst Case,6,48,Merge Sort,8.243498,True
+600,Worst Case,7,49,Insertion Sort,107.853661,True
+600,Worst Case,7,49,Merge Sort,4.186285,True
+600,Worst Case,8,50,Insertion Sort,105.329812,True
+600,Worst Case,8,50,Merge Sort,5.028487,True
+600,Worst Case,9,51,Insertion Sort,156.229232,True
+600,Worst Case,9,51,Merge Sort,7.206971,True
+600,Hampir Terurut,0,42,Insertion Sort,0.703510,True
+600,Hampir Terurut,0,42,Merge Sort,6.386000,True
+600,Hampir Terurut,1,43,Insertion Sort,0.624297,True
+600,Hampir Terurut,1,43,Merge Sort,5.316653,True
+600,Hampir Terurut,2,44,Insertion Sort,0.372258,True
+600,Hampir Terurut,2,44,Merge Sort,3.474914,True
+600,Hampir Terurut,3,45,Insertion Sort,0.561079,True
+600,Hampir Terurut,3,45,Merge Sort,4.663161,True
+600,Hampir Terurut,4,46,Insertion Sort,0.469398,True
+600,Hampir Terurut,4,46,Merge Sort,4.069468,True
+600,Hampir Terurut,5,47,Insertion Sort,0.532043,True
+600,Hampir Terurut,5,47,Merge Sort,3.829991,True
+600,Hampir Terurut,6,48,Insertion Sort,0.521705,True
+600,Hampir Terurut,6,48,Merge Sort,4.897525,True
+600,Hampir Terurut,7,49,Insertion Sort,0.371346,True
+600,Hampir Terurut,7,49,Merge Sort,4.421567,True
+600,Hampir Terurut,8,50,Insertion Sort,0.404272,True
+600,Hampir Terurut,8,50,Merge Sort,4.630950,True
+600,Hampir Terurut,9,51,Insertion Sort,0.611540,True
+600,Hampir Terurut,9,51,Merge Sort,4.567690,True
+800,Best Case,0,42,Insertion Sort,0.536136,True
+800,Best Case,0,42,Merge Sort,4.861783,True
+800,Best Case,1,43,Insertion Sort,0.488581,True
+800,Best Case,1,43,Merge Sort,6.706839,True
+800,Best Case,2,44,Insertion Sort,0.750581,True
+800,Best Case,2,44,Merge Sort,6.095285,True
+800,Best Case,3,45,Insertion Sort,0.854629,True
+800,Best Case,3,45,Merge Sort,7.494073,True
+800,Best Case,4,46,Insertion Sort,0.707174,True
+800,Best Case,4,46,Merge Sort,5.402848,True
+800,Best Case,5,47,Insertion Sort,0.670509,True
+800,Best Case,5,47,Merge Sort,7.008946,True
+800,Best Case,6,48,Insertion Sort,0.488357,True
+800,Best Case,6,48,Merge Sort,5.248526,True
+800,Best Case,7,49,Insertion Sort,0.507878,True
+800,Best Case,7,49,Merge Sort,6.742585,True
+800,Best Case,8,50,Insertion Sort,0.809287,True
+800,Best Case,8,50,Merge Sort,5.652392,True
+800,Best Case,9,51,Insertion Sort,0.472159,True
+800,Best Case,9,51,Merge Sort,6.808486,True
+800,Acak,0,42,Insertion Sort,112.441632,True
+800,Acak,0,42,Merge Sort,11.012833,True
+800,Acak,1,43,Insertion Sort,117.709405,True
+800,Acak,1,43,Merge Sort,8.487672,True
+800,Acak,2,44,Insertion Sort,93.982272,True
+800,Acak,2,44,Merge Sort,7.962200,True
+800,Acak,3,45,Insertion Sort,108.290032,True
+800,Acak,3,45,Merge Sort,7.508404,True
+800,Acak,4,46,Insertion Sort,108.427552,True
+800,Acak,4,46,Merge Sort,8.128258,True
+800,Acak,5,47,Insertion Sort,100.576813,True
+800,Acak,5,47,Merge Sort,8.050187,True
+800,Acak,6,48,Insertion Sort,84.961734,True
+800,Acak,6,48,Merge Sort,10.071505,True
+800,Acak,7,49,Insertion Sort,97.781886,True
+800,Acak,7,49,Merge Sort,9.224044,True
+800,Acak,8,50,Insertion Sort,127.190212,True
+800,Acak,8,50,Merge Sort,7.198639,True
+800,Acak,9,51,Insertion Sort,95.693972,True
+800,Acak,9,51,Merge Sort,7.612629,True
+800,Worst Case,0,42,Insertion Sort,188.410774,True
+800,Worst Case,0,42,Merge Sort,5.929029,True
+800,Worst Case,1,43,Insertion Sort,184.151099,True
+800,Worst Case,1,43,Merge Sort,5.411503,True
+800,Worst Case,2,44,Insertion Sort,185.915050,True
+800,Worst Case,2,44,Merge Sort,5.048179,True
+800,Worst Case,3,45,Insertion Sort,223.678243,True
+800,Worst Case,3,45,Merge Sort,6.193729,True
+800,Worst Case,4,46,Insertion Sort,187.453982,True
+800,Worst Case,4,46,Merge Sort,6.877917,True
+800,Worst Case,5,47,Insertion Sort,168.565245,True
+800,Worst Case,5,47,Merge Sort,6.064761,True
+800,Worst Case,6,48,Insertion Sort,169.682558,True
+800,Worst Case,6,48,Merge Sort,5.557539,True
+800,Worst Case,7,49,Insertion Sort,211.244279,True
+800,Worst Case,7,49,Merge Sort,5.870856,True
+800,Worst Case,8,50,Insertion Sort,198.262680,True
+800,Worst Case,8,50,Merge Sort,6.246884,True
+800,Worst Case,9,51,Insertion Sort,189.785221,True
+800,Worst Case,9,51,Merge Sort,5.032326,True
+800,Hampir Terurut,0,42,Insertion Sort,0.784621,True
+800,Hampir Terurut,0,42,Merge Sort,7.261502,True
+800,Hampir Terurut,1,43,Insertion Sort,0.546830,True
+800,Hampir Terurut,1,43,Merge Sort,4.787674,True
+800,Hampir Terurut,2,44,Insertion Sort,0.476807,True
+800,Hampir Terurut,2,44,Merge Sort,5.331330,True
+800,Hampir Terurut,3,45,Insertion Sort,1.009566,True
+800,Hampir Terurut,3,45,Merge Sort,5.546231,True
+800,Hampir Terurut,4,46,Insertion Sort,0.478520,True
+800,Hampir Terurut,4,46,Merge Sort,6.087249,True
+800,Hampir Terurut,5,47,Insertion Sort,0.666900,True
+800,Hampir Terurut,5,47,Merge Sort,5.229141,True
+800,Hampir Terurut,6,48,Insertion Sort,0.510008,True
+800,Hampir Terurut,6,48,Merge Sort,4.250838,True
+800,Hampir Terurut,7,49,Insertion Sort,0.419679,True
+800,Hampir Terurut,7,49,Merge Sort,4.700457,True
+800,Hampir Terurut,8,50,Insertion Sort,0.464682,True
+800,Hampir Terurut,8,50,Merge Sort,4.352077,True
+800,Hampir Terurut,9,51,Insertion Sort,0.474954,True
+800,Hampir Terurut,9,51,Merge Sort,5.225773,True
+1000,Best Case,0,42,Insertion Sort,0.590761,True
+1000,Best Case,0,42,Merge Sort,6.418552,True
+1000,Best Case,1,43,Insertion Sort,0.583564,True
+1000,Best Case,1,43,Merge Sort,5.866824,True
+1000,Best Case,2,44,Insertion Sort,0.580744,True
+1000,Best Case,2,44,Merge Sort,7.006820,True
+1000,Best Case,3,45,Insertion Sort,0.565741,True
+1000,Best Case,3,45,Merge Sort,5.480022,True
+1000,Best Case,4,46,Insertion Sort,0.587463,True
+1000,Best Case,4,46,Merge Sort,6.435027,True
+1000,Best Case,5,47,Insertion Sort,0.645318,True
+1000,Best Case,5,47,Merge Sort,6.810227,True
+1000,Best Case,6,48,Insertion Sort,0.781177,True
+1000,Best Case,6,48,Merge Sort,7.816012,True
+1000,Best Case,7,49,Insertion Sort,0.936366,True
+1000,Best Case,7,49,Merge Sort,6.292381,True
+1000,Best Case,8,50,Insertion Sort,0.650795,True
+1000,Best Case,8,50,Merge Sort,9.157598,True
+1000,Best Case,9,51,Insertion Sort,0.691509,True
+1000,Best Case,9,51,Merge Sort,6.381836,True
+1000,Acak,0,42,Insertion Sort,195.591646,True
+1000,Acak,0,42,Merge Sort,11.738661,True
+1000,Acak,1,43,Insertion Sort,243.539707,True
+1000,Acak,1,43,Merge Sort,10.899258,True
+1000,Acak,2,44,Insertion Sort,258.699956,True
+1000,Acak,2,44,Merge Sort,10.253810,True
+1000,Acak,3,45,Insertion Sort,156.971778,True
+1000,Acak,3,45,Merge Sort,9.616821,True
+1000,Acak,4,46,Insertion Sort,128.922678,True
+1000,Acak,4,46,Merge Sort,9.636894,True
+1000,Acak,5,47,Insertion Sort,222.788972,True
+1000,Acak,5,47,Merge Sort,16.172217,True
+1000,Acak,6,48,Insertion Sort,193.783646,True
+1000,Acak,6,48,Merge Sort,15.680659,True
+1000,Acak,7,49,Insertion Sort,250.776079,True
+1000,Acak,7,49,Merge Sort,11.402485,True
+1000,Acak,8,50,Insertion Sort,218.317675,True
+1000,Acak,8,50,Merge Sort,16.506682,True
+1000,Acak,9,51,Insertion Sort,229.703826,True
+1000,Acak,9,51,Merge Sort,13.874703,True
+1000,Worst Case,0,42,Insertion Sort,293.086974,True
+1000,Worst Case,0,42,Merge Sort,8.208089,True
+1000,Worst Case,1,43,Insertion Sort,300.779296,True
+1000,Worst Case,1,43,Merge Sort,12.070215,True
+1000,Worst Case,2,44,Insertion Sort,286.578234,True
+1000,Worst Case,2,44,Merge Sort,8.353089,True
+1000,Worst Case,3,45,Insertion Sort,254.024959,True
+1000,Worst Case,3,45,Merge Sort,6.169423,True
+1000,Worst Case,4,46,Insertion Sort,205.199972,True
+1000,Worst Case,4,46,Merge Sort,4.524594,True
+1000,Worst Case,5,47,Insertion Sort,169.605499,True
+1000,Worst Case,5,47,Merge Sort,5.013494,True
+1000,Worst Case,6,48,Insertion Sort,183.885603,True
+1000,Worst Case,6,48,Merge Sort,8.543770,True
+1000,Worst Case,7,49,Insertion Sort,286.092217,True
+1000,Worst Case,7,49,Merge Sort,5.054871,True
+1000,Worst Case,8,50,Insertion Sort,191.310227,True
+1000,Worst Case,8,50,Merge Sort,4.642172,True
+1000,Worst Case,9,51,Insertion Sort,190.605452,True
+1000,Worst Case,9,51,Merge Sort,4.587113,True
+1000,Hampir Terurut,0,42,Insertion Sort,0.432371,True
+1000,Hampir Terurut,0,42,Merge Sort,4.055342,True
+1000,Hampir Terurut,1,43,Insertion Sort,0.431366,True
+1000,Hampir Terurut,1,43,Merge Sort,4.130690,True
+1000,Hampir Terurut,2,44,Insertion Sort,0.693419,True
+1000,Hampir Terurut,2,44,Merge Sort,4.946094,True
+1000,Hampir Terurut,3,45,Insertion Sort,0.468457,True
+1000,Hampir Terurut,3,45,Merge Sort,4.343550,True
+1000,Hampir Terurut,4,46,Insertion Sort,0.640281,True
+1000,Hampir Terurut,4,46,Merge Sort,6.119909,True
+1000,Hampir Terurut,5,47,Insertion Sort,0.881495,True
+1000,Hampir Terurut,5,47,Merge Sort,5.206306,True
+1000,Hampir Terurut,6,48,Insertion Sort,0.483185,True
+1000,Hampir Terurut,6,48,Merge Sort,4.262595,True
+1000,Hampir Terurut,7,49,Insertion Sort,0.538699,True
+1000,Hampir Terurut,7,49,Merge Sort,4.697158,True
+1000,Hampir Terurut,8,50,Insertion Sort,0.450492,True
+1000,Hampir Terurut,8,50,Merge Sort,4.306193,True
+1000,Hampir Terurut,9,51,Insertion Sort,0.428137,True
+1000,Hampir Terurut,9,51,Merge Sort,5.581072,True

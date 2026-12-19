@@ -1,0 +1,74 @@
+TARGET: /home/ridanxd/tubesaka/tubes-aka/gui.py
+CHANGED_SYMBOLS: AutoSortApp.run_merge_sort, AutoSortApp.run_sort, AutoSortApp.show_comparison_chart, AutoSortApp.prepare_data
+BASELINE_SHA256: b4b6d993f7d738840d5cdca582f50eb2ef2904df2120e618205b6c94d9c7bcdd
+MODIFIED_SHA256: b0b9357abddcff4e55415061e5b704976b46edf5e1d2039c636d5368d50c93a3
+ROLLBACK_SHA256: b4b6d993f7d738840d5cdca582f50eb2ef2904df2120e618205b6c94d9c7bcdd
+STATE: merge/chart methods absent -> present -> absent on rolled-back copy
+
+BASELINE COMMAND: ['/usr/bin/python3', '-c', 'import sys,types,importlib.util\ntk=types.ModuleType("tkinter"); tk.ttk=types.ModuleType("tkinter.ttk"); tk.messagebox=types.ModuleType("tkinter.messagebox")\nsys.modules["tkinter"]=tk; sys.modules["tkinter.ttk"]=tk.ttk; sys.modules["tkinter.messagebox"]=tk.messagebox\ns=importlib.util.spec_from_file_location("probe_gui",sys.argv[1]); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)\nprint("MERGE_BUTTON_METHOD="+str(hasattr(m.AutoSortApp,"run_merge_sort")))\nprint("CHART_METHOD="+str(hasattr(m.AutoSortApp,"show_comparison_chart")))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/gui/BASELINE.py']
+BASELINE STDOUT: 'MERGE_BUTTON_METHOD=False\nCHART_METHOD=False\n'
+BASELINE STDERR: ''
+BASELINE EXIT: 0
+
+MODIFIED COMMAND: ['/usr/bin/python3', '-c', 'import sys,types,importlib.util\ntk=types.ModuleType("tkinter"); tk.ttk=types.ModuleType("tkinter.ttk"); tk.messagebox=types.ModuleType("tkinter.messagebox")\nsys.modules["tkinter"]=tk; sys.modules["tkinter.ttk"]=tk.ttk; sys.modules["tkinter.messagebox"]=tk.messagebox\ns=importlib.util.spec_from_file_location("probe_gui",sys.argv[1]); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)\nprint("MERGE_BUTTON_METHOD="+str(hasattr(m.AutoSortApp,"run_merge_sort")))\nprint("CHART_METHOD="+str(hasattr(m.AutoSortApp,"show_comparison_chart")))\n', '/home/ridanxd/tubesaka/tubes-aka/gui.py']
+MODIFIED STDOUT: 'MERGE_BUTTON_METHOD=True\nCHART_METHOD=True\n'
+MODIFIED STDERR: ''
+MODIFIED EXIT: 0
+
+ROLLBACK_COMMAND COMMAND: ['/home/ridanxd/tubesaka/tubes-aka/verification/gui/ROLLBACK.sh', '/home/ridanxd/tubesaka/tubes-aka/verification/gui/ROLLBACK_COPY.py']
+ROLLBACK_COMMAND STDOUT: ''
+ROLLBACK_COMMAND STDERR: ''
+ROLLBACK_COMMAND EXIT: 0
+
+ROLLBACK COMMAND: ['/usr/bin/python3', '-c', 'import sys,types,importlib.util\ntk=types.ModuleType("tkinter"); tk.ttk=types.ModuleType("tkinter.ttk"); tk.messagebox=types.ModuleType("tkinter.messagebox")\nsys.modules["tkinter"]=tk; sys.modules["tkinter.ttk"]=tk.ttk; sys.modules["tkinter.messagebox"]=tk.messagebox\ns=importlib.util.spec_from_file_location("probe_gui",sys.argv[1]); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)\nprint("MERGE_BUTTON_METHOD="+str(hasattr(m.AutoSortApp,"run_merge_sort")))\nprint("CHART_METHOD="+str(hasattr(m.AutoSortApp,"show_comparison_chart")))\n', '/home/ridanxd/tubesaka/tubes-aka/verification/gui/ROLLBACK_COPY.py']
+ROLLBACK STDOUT: 'MERGE_BUTTON_METHOD=False\nCHART_METHOD=False\n'
+ROLLBACK STDERR: ''
+ROLLBACK EXIT: 0
+
+GUI HEADLESS INTEGRATION: 16/16 combinations passed; rendering not tested (libtk8.6.so missing).
+BENCHMARK: 480/480 validated; raw/summary/chart created on same device.
+FOLLOW-UP GUI TEST 2026-12-19
+INITIAL COMMAND: xvfb-run -a python3 - (16 GUI combinations and chart)
+INITIAL STDERR: ImportError: libtk8.6.so: cannot open shared object file: No such file or directory
+INITIAL EXIT: 1
+CORRECTION: extracted official Arch tcl/tk packages to /tmp/tubesaka-tk; used LD_LIBRARY_PATH, TCL_LIBRARY, TK_LIBRARY with xvfb-run; no system install or repository-vendored library.
+COMMAND: LD_LIBRARY_PATH=/tmp/tubesaka-tk/usr/lib TCL_LIBRARY=/tmp/tubesaka-tk/usr/lib/tcl8.6 TK_LIBRARY=/tmp/tubesaka-tk/usr/lib/tk8.6 xvfb-run -a python3 - (16 real Tk sort combinations and chart window)
+INPUTS: n=100; Acak/Best Case/Worst Case/Hampir Terurut; Ascending/Descending; Insertion Sort/Merge Sort
+STDOUT:
+PASS REAL GUI 16/16 sort combinations
+PASS REAL GUI chart window opens
+gui_test_exit=0
+STDERR: (empty)
+EXIT: 0
+
+SCREENSHOT TEST 2026-12-19
+COMMAND: LD_LIBRARY_PATH=/tmp/tubesaka-tk/usr/lib TCL_LIBRARY=/tmp/tubesaka-tk/usr/lib/tcl8.6 TK_LIBRARY=/tmp/tubesaka-tk/usr/lib/tk8.6 xvfb-run -a -s "-screen 0 1280x900x24" python3 - (AutoSortApp; Acak/Ascending/n=100; run_merge_sort; ImageGrab.grab)
+STDOUT: status Jumlah data: 100 | Kondisi: Acak | Urutan: Ascending | Pengurutan selesai
+result Merge Sort: 0.6826 ms
+size (1000, 650)
+STDERR: (empty)
+EXIT: 0
+SCREENSHOT: /home/ridanxd/tubesaka/tubes-aka/docs/screenshot_gui_merge_sort.png
+SHA256: 934b475182f744fee23ec963960bbb4b58972f33716425d705112bdab678cfbb
+
+SYSTEM TK INSTALL AND RETEST 2026-12-19
+COMMAND: sudo pacman -S --noconfirm tk
+STDOUT: installed tcl 8.6.16-1 and tk 8.6.16-1
+EXIT: 0
+COMMAND: pacman -Q tk tcl
+STDOUT: tk 8.6.16-1
+tcl 8.6.16-1
+STDERR: (empty)
+EXIT: 0
+COMMAND: python3 -c "import tkinter; print('Tk', tkinter.TkVersion)"
+STDOUT: Tk 8.6
+STDERR: (empty)
+EXIT: 0
+COMMAND: xvfb-run -a python3 - (AutoSortApp Merge Sort n=100 Acak Ascending; open chart)
+STDOUT: PASS GUI Merge Sort + chart tanpa pustaka sementara
+STDERR: (empty)
+EXIT: 0
+COMMAND: python3 -m unittest discover -q
+STDOUT: (empty)
+STDERR: Ran 4 tests in 0.429s; OK
+EXIT: 0
